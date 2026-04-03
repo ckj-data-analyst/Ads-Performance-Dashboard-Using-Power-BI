@@ -68,7 +68,3 @@ This Power BI dashboard provides a comprehensive analysis of advertising campaig
 ## 🎯 Conclusion
 
 This dashboard enables stakeholders to monitor campaign performance and make informed decisions to maximize return on investment (ROI).
-
----
-
-⭐ Connect with me on LinkedIn for more Data Analytics projects!
